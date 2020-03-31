@@ -1,1 +1,2 @@
 + [浅谈数据库用户表结构设计，第三方登录](https://www.cnblogs.com/jiqing9006/p/5937733.html)
++ [Enabling Unlimited Strength Jurisdiction Policy](https://github.com/open-eid/cdoc4j/wiki/Enabling-Unlimited-Strength-Jurisdiction-Policy)
